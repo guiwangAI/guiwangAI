@@ -33,7 +33,7 @@ I'm open to research collaborations and internship opportunities.
 | [**HLCU**](https://github.com/guiwangAI/HLCU) | Underwater 3D reconstruction |
 | [**DAGS**](https://github.com/guiwangAI/DAGS) | 3D Gaussian Splatting |
 | [**SAOD**](https://github.com/guiwangAI/SAOD) | Acoustic-optical underwater object detection |
-| [**MASD-YOLO**](https://github.com/guiwangAI/MASD-YOLO) | Maritime object detection |
+| [**MASD-YOLO**](https://github.com/guiwangAI/MASD-YOLO) | Remote sensing object detection |
 
 ---
 
