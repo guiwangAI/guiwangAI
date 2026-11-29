@@ -39,6 +39,5 @@ I'm open to research collaborations and internship opportunities.
 
 <p align="center">
   <a href="https://guiwangai.github.io/"><strong>More about my research →</strong></a>
-  <br><br>
-  <em>此心安处是吾乡。</em>
+  
 </p>
