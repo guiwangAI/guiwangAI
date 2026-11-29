@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Jiacheng Li! 👋</h1>
 
 <p align="center">
-  <strong>Undergraduate Researcher · Dalian Maritime University</strong><br>
+  <strong>Undergraduate · Dalian Maritime University</strong><br>
   3D Computer Vision · Gaussian Splatting · Multimodal Perception
 </p>
 
