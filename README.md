@@ -1,8 +1,8 @@
 <h1 align="center">Hi there, I'm Jiacheng Li! 👋</h1>
 
 <p align="center">
-  <strong>Undergraduate Researcher @ Dalian Maritime University</strong><br>
-  <em>Exploring 3D vision and multimodal perception in challenging environments.</em>
+  <strong>Undergraduate Researcher · Dalian Maritime University</strong><br>
+  3D Computer Vision · Gaussian Splatting · Multimodal Perception
 </p>
 
 <p align="center">
@@ -13,44 +13,35 @@
 
 ## 🌊 About Me
 
-I'm an undergraduate student in Automation (2024–2028) at **Dalian Maritime University**, interested in building visual representations that work beyond ideal imaging conditions.
+I'm an undergraduate student majoring in Automation at **Dalian Maritime University** (2024–2028). My research interests include:
 
-- 🔭 **Research:** 3D Gaussian Splatting, underwater reconstruction, and multimodal perception.
-- 🌱 **Currently exploring:** low-light 3D vision and joint reconstruction and detection.
-- 🤝 **Open to:** research collaborations and research internships.
+- 🔭 3D vision, Gaussian Splatting and novel view synthesis
+- 🌊 Underwater vision and low-light imaging
+- 🧩 Multimodal learning and object detection
 
-## ✨ Recent News
+I'm open to research collaborations and internship opportunities.
 
-- **2026** — HLCU accepted at **ACCV 2026**!
-- **August 2026** — ZAUGS accepted by **Ocean Engineering** and subsequently published.
+## ✨ News
+
+- 🎉 **2026** — HLCU accepted at **ACCV 2026**.
+- 🎉 **2026** — ZAUGS published in **Ocean Engineering**.
 
 ## 📚 Selected Publications
 
-<table>
-<tr>
-<td width="35%" valign="top"><a href="https://github.com/guiwangAI/HLCU"><img src="https://raw.githubusercontent.com/guiwangAI/HLCU/main/assets/overview.jpg" alt="HLCU framework overview" width="100%"></a></td>
-<td valign="top">
-<strong>HLCU: Heterogeneity-Guided Local Consensus Gaussian Splatting for Underwater Reconstruction and Rendering</strong><br><br>
-<strong>Jiacheng Li</strong>, Ximan Zhao, Xuanhe Chu, Miaoxin Lu, Siyuan Liu<br>
-<em>Asian Conference on Computer Vision (ACCV), 2026 · Accepted</em><br><br>
-Adaptive local modeling and optimal-transport-based boundary consensus for coherent underwater reconstruction.<br><br>
-<a href="https://github.com/guiwangAI/HLCU"><img alt="Code" src="https://img.shields.io/badge/Code-GitHub-24292f?logo=github"></a>
-<a href="https://guiwangai.github.io/#publications"><img alt="Research" src="https://img.shields.io/badge/Research-Website-2563EB"></a>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<strong>Zone-adaptive underwater Gaussian Splatting for consistent 3D reconstruction and rendering (ZAUGS)</strong><br><br>
-<strong>Jiacheng Li</strong>, Xuanhe Chu, Ximan Zhao, Junwen Tian, Dinghua Zhang, Yongjun Gong, Siyuan Liu<br>
-<em>Ocean Engineering, 366, 127817 (2026)</em><br><br>
-Region-adaptive reconstruction with cross-zone consistency and selective Gaussian densification.<br><br>
-<a href="https://doi.org/10.1016/j.oceaneng.2026.127817"><img alt="Paper" src="https://img.shields.io/badge/Paper-DOI-007C83"></a>
-</td>
-</tr>
-</table>
+### HLCU
+
+<img alt="ACCV 2026" src="https://img.shields.io/badge/ACCV-2026-2563EB"> <img alt="Accepted" src="https://img.shields.io/badge/Status-Accepted-238636">
+
+**HLCU: Heterogeneity-Guided Local Consensus Gaussian Splatting for Underwater Reconstruction and Rendering**
+
+**Jiacheng Li**, Ximan Zhao, Xuanhe Chu, Miaoxin Lu, Siyuan Liu
+
+*Asian Conference on Computer Vision (ACCV), 2026.*
+
+[![Code](https://img.shields.io/badge/Code-GitHub-24292f?logo=github)](https://github.com/guiwangAI/HLCU)
 
 <details>
-<summary>📖 BibTeX citations</summary>
+<summary>BibTeX</summary>
 
 ```bibtex
 @inproceedings{li2026hlcu,
@@ -60,7 +51,26 @@ Region-adaptive reconstruction with cross-zone consistency and selective Gaussia
   year={2026},
   note={Accepted}
 }
+```
 
+</details>
+
+### ZAUGS
+
+<img alt="Ocean Engineering 2026" src="https://img.shields.io/badge/Ocean_Engineering-2026-007C83"> <img alt="Published" src="https://img.shields.io/badge/Status-Published-238636">
+
+**Zone-adaptive underwater Gaussian Splatting for consistent 3D reconstruction and rendering**
+
+**Jiacheng Li**, Xuanhe Chu, Ximan Zhao, Junwen Tian, Dinghua Zhang, Yongjun Gong, Siyuan Liu
+
+*Ocean Engineering*, 366, 127817 (2026).
+
+[![Paper](https://img.shields.io/badge/Paper-DOI-007C83)](https://doi.org/10.1016/j.oceaneng.2026.127817)
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
 @article{li2026zaugs,
   title={Zone-adaptive underwater Gaussian Splatting for consistent 3D reconstruction and rendering},
   author={Li, Jiacheng and Chu, Xuanhe and Zhao, Ximan and Tian, Junwen and Zhang, Dinghua and Gong, Yongjun and Liu, Siyuan},
@@ -76,17 +86,17 @@ Region-adaptive reconstruction with cross-zone consistency and selective Gaussia
 
 ## 🧪 Research Projects
 
-| Project | Research Focus |
+| Project | Research Area |
 | :--- | :--- |
-| [**HLCU**](https://github.com/guiwangAI/HLCU) | Underwater reconstruction and novel view synthesis |
+| [**HLCU**](https://github.com/guiwangAI/HLCU) | Underwater 3D reconstruction |
 | [**DAGS**](https://github.com/guiwangAI/DAGS) | 3D Gaussian Splatting |
 | [**SAOD**](https://github.com/guiwangAI/SAOD) | Acoustic-optical underwater object detection |
 | [**MASD-YOLO**](https://github.com/guiwangAI/MASD-YOLO) | Maritime object detection |
 
-<p align="center">
-  <a href="https://guiwangai.github.io/"><strong>Explore my research on my personal website →</strong></a>
-</p>
-
 ---
 
-<p align="center"><em>此心安处是吾乡。</em></p>
+<p align="center">
+  <a href="https://guiwangai.github.io/"><strong>More about my research →</strong></a>
+  <br><br>
+  <em>此心安处是吾乡。</em>
+</p>
