@@ -24,13 +24,13 @@ I'm open to research collaborations and internships.
 
 ## 🧪 Research Projects
 
-| Project | What it does |
+| Project | Research Area |
 | :--- | :--- |
-| [**SeaGA**](https://github.com/guiwangAI/SeaGA) | Uses multi-view geometry and light path length to recover fine details in underwater scenes. |
-| [**HLCU**](https://github.com/guiwangAI/HLCU) | Matches Gaussians across neighboring regions to keep underwater reconstructions consistent at region boundaries. |
-| [**DAGS**](https://github.com/guiwangAI/DAGS) | Uses 2D detections from multiple views to guide Gaussian densification around objects. |
-| [**SAOD**](https://github.com/guiwangAI/SAOD) | Uses sonar features to help detect objects in underwater optical images. |
-| [**MASD-YOLO**](https://github.com/guiwangAI/MASD-YOLO) | Detects small, closely spaced ships in optical and synthetic aperture radar (SAR) imagery. |
+| [**SeaGA**](https://github.com/guiwangAI/SeaGA) | Underwater Gaussian Splatting |
+| [**HLCU**](https://github.com/guiwangAI/HLCU) | Underwater 3D reconstruction |
+| [**DAGS**](https://github.com/guiwangAI/DAGS) | 3D Gaussian Splatting |
+| [**SAOD**](https://github.com/guiwangAI/SAOD) | Acoustic-optical underwater object detection |
+| [**MASD-YOLO**](https://github.com/guiwangAI/MASD-YOLO) | Remote sensing object detection |
 
 ---
 
