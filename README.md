@@ -21,6 +21,7 @@ I'm open to research collaborations and internships.
 
 - The [**SeaGA** source code](https://github.com/guiwangAI/SeaGA) is now available for underwater reconstruction and rendering.
 - Our [**HLCU** paper](https://openaccess.thecvf.com/content/ACCV2026/html/Li_HLCU_Heterogeneity-Guided_Local_Consensus_Gaussian_Splatting_for_Underwater_Reconstruction_and_ACCV_2026_paper.html) appeared in the **ACCV 2026** proceedings.
+- Our [**ZAUGS** paper](https://doi.org/10.1016/j.oceaneng.2026.127817) was published in **Ocean Engineering** in 2026.
 
 ## 🧪 Research Projects
 
